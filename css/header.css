@@ -1,0 +1,109 @@
+    @font-face {
+    font-family: 'HelveticaNeue';
+    src: url('../fonts/helveticaneuecyr_roman.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HelveticaNeue';
+    src: url('../fonts/helveticaneuecyr_black.otf') format('opentype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HelveticaNeue';
+    src: url('../fonts/helveticaneuecyr_thin.otf') format('opentype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HelveticaNeue';
+    src: url('../fonts/helveticaneuecyr_ultralight.otf') format('opentype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+    .header-box {
+        width: 100%;
+        box-sizing:  border-box;
+        border-radius: 0px 0px 16px 16px;
+        height: 150px;
+        background-color: #04ffff6c;
+        border: 5px solid rgba(255, 255, 255, 0.25);
+        padding: 0px;
+        margin: 0px;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+
+        box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+
+        background-image: url('../latar/Nicole.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        /*tata letak*/
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding-left: 20px;
+    }
+
+        /*pfp*/
+        .avatar{
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            margin-right: 15px;
+            border: 2px solid white;
+        }
+
+        /*tekspfp*/
+        .info-profil{
+                display: flex;
+                flex-direction: column;
+                gap: 4px;
+        }
+
+        .info-profil .nama{
+                margin: 0;
+                margin-bottom: 0px;
+                font-family: 'HelveticaNeue', sans-serif;
+                font-weight: 900;
+                font-size: 20px;
+                color: #ffffff;
+        }
+
+        .info-profil .status{
+            margin: 0;
+            margin-bottom: 0px;
+            font-family: 'HelveticaNeue', sans-serif;
+            font-weight: 400;
+            font-size: 13px;
+            color: #fdfcfc; 
+        }
+        .info-profil p {
+            margin: 0; 
+            font-size: 14px;
+            color: #fdfcfc;
+            font-family: 'HelveticaNeue', sans-serif;
+            font-weight: 400; 
+        }
+
+        .info-profil .link-email {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .info-profil .link-email:hover{
+            text-decoration: underline;
+        }
